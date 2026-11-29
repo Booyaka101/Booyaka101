@@ -1,10 +1,10 @@
 {
  "census": {
-  "high": 24,
-  "scripted": 34,
+  "high": 26,
+  "scripted": 36,
   "top_downloads": 0,
   "top_name": null,
-  "total": 3680
+  "total": 3719
  },
  "eslint": {
   "broke": 6,
@@ -15,35 +15,35 @@
   "v9": "9.39.5"
  },
  "fable": null,
- "generated_utc": "2026-11-28T11:10:02+00:00",
+ "generated_utc": "2026-11-29T11:10:00+00:00",
  "npm": {
   "each": {
-   "@booyaka/mcp-vet": 216,
-   "actions-attic": 13,
-   "agent-plugins-conformance-kit": 28,
-   "cargo-witness": 15,
+   "@booyaka/mcp-vet": 210,
+   "actions-attic": 12,
+   "agent-plugins-conformance-kit": 25,
+   "cargo-witness": 14,
    "cse-bridge": 19,
-   "eslint10-matrix": 16,
-   "gemcatch": 16,
+   "eslint10-matrix": 17,
+   "gemcatch": 17,
    "grok-loop-kit": 24,
-   "grokscope": 30,
-   "mcp-app-debug": 48,
-   "npm-script-lens": 471,
-   "pal-schema-collect": 12,
+   "grokscope": 31,
+   "mcp-app-debug": 39,
+   "npm-script-lens": 540,
+   "pal-schema-collect": 13,
    "pmpt-eject": 5,
    "pnpm11-ci-guard": 13,
    "runner-drift": 61,
-   "studio-os": 13,
+   "studio-os": 12,
    "ts7-compat-guard": 88,
-   "wow-secret-lint": 70
+   "wow-secret-lint": 66
   },
   "packages": 18,
   "top": "npm-script-lens",
-  "top_n": 471,
-  "weekly": 1158
+  "top_n": 540,
+  "weekly": 1206
  },
  "radar": {
-  "affected": 1377,
+  "affected": 1393,
   "buckets": [
    [
     "2026.12",
@@ -55,7 +55,7 @@
    ],
    [
     "2027.6",
-    43
+    44
    ],
    [
     "2027.7",
@@ -63,33 +63,33 @@
    ],
    [
     "2027.8",
-    919
+    929
    ],
    [
     "2027.9",
-    92
+    94
    ],
    [
     "2027.10",
-    168
+    170
    ],
    [
     "2027.12",
-    80
+    81
    ]
   ],
-  "clean": 6060,
+  "clean": 6140,
   "core": "2027.1",
-  "findings": 2951,
-  "generated": "2026-11-28T03:40:53Z",
+  "findings": 2976,
+  "generated": "2026-11-29T03:41:30Z",
   "next_count": 1,
   "next_release": "2026.12",
   "rules": 155,
-  "scanned": 7348
+  "scanned": 7443
  },
  "upstream": {
   "merged": 15,
-  "open": 11,
+  "open": 9,
   "projects": 14,
   "top": [
    [

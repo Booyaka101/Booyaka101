@@ -8,11 +8,11 @@ Hong Kong. I build guardrails for dependency and toolchain risk, plus local AI p
 </picture>
 
 <!-- auto:stamp -->
-<sub>Live figures, rebuilt 2026-11-28.</sub>
+<sub>Live figures, rebuilt 2026-11-29.</sub>
 <!-- /auto:stamp -->
 
 <!-- auto:npm -->
-> The packages I publish are pulling **1,158** installs a week between **18** of them, most of it `npm-script-lens` at 471.
+> The packages I publish are pulling **1,206** installs a week between **18** of them, most of it `npm-script-lens` at 540.
 <!-- /auto:npm -->
 
 ### Ecosystem watch
@@ -22,7 +22,7 @@ Three ecosystems I crawl on a schedule, so the answer is already sitting there w
 **[hass-breakage-radar](https://github.com/Booyaka101/hass-breakage-radar)**. Which of your Home Assistant custom integrations stop working, and in which future release. Crawls every HACS integration daily for deprecated HA APIs, and ships a HACS-installable integration that reports on your own box. [Live dashboard](https://booyaka101.github.io/hass-breakage-radar/).
 
 <!-- auto:radar -->
-> Today's crawl checked **7,348** HACS integrations against core 2027.1 and found **2,951** deprecation hits across **1,377** repos. **6,060** are clean. Next up: **1** break in Home Assistant 2026.12.
+> Today's crawl checked **7,443** HACS integrations against core 2027.1 and found **2,976** deprecation hits across **1,393** repos. **6,140** are clean. Next up: **1** break in Home Assistant 2026.12.
 <!-- /auto:radar -->
 
 <picture>
@@ -39,7 +39,7 @@ Three ecosystems I crawl on a schedule, so the answer is already sitting there w
 **[npm-install-census](https://github.com/Booyaka101/npm-install-census)**. What actually runs at `npm install` time, measured daily against a download-ranked sample of the registry with npm-script-lens. [Live dashboard](https://booyaka101.github.io/npm-install-census/).
 
 <!-- auto:census -->
-> Today's census audited **3,680** packages from the registry: **34** run an install script, **24** score HIGH.
+> Today's census audited **3,719** packages from the registry: **36** run an install script, **26** score HIGH.
 <!-- /auto:census -->
 
 ### Tools
@@ -67,7 +67,7 @@ Three ecosystems I crawl on a schedule, so the answer is already sitting there w
 ### Upstream
 
 <!-- auto:upstream -->
-When I depend on something and hit a real bug, I send the fix back. **15 merged PRs across 14 projects**, including core, nvim-lspconfig, sqlfluff (2), awesome-nodejs-security, minijinja, this-week-in-rust, soccerdata, aeon, default, awesome-mcp-devtools. 11 more open.
+When I depend on something and hit a real bug, I send the fix back. **15 merged PRs across 14 projects**, including core, nvim-lspconfig, sqlfluff (2), awesome-nodejs-security, minijinja, this-week-in-rust, soccerdata, aeon, default, awesome-mcp-devtools. 9 more open.
 <!-- /auto:upstream -->
 
 [Every PR I've opened](https://github.com/issues?q=author%3ABooyaka101+is%3Apr) · [issues I've filed](https://github.com/issues?q=author%3ABooyaka101+is%3Aissue+-author%3Aapp%2Fgithub-actions)
