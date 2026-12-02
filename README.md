@@ -8,7 +8,7 @@ Hong Kong. I build guardrails for dependency and toolchain risk, plus local AI p
 </picture>
 
 <!-- auto:stamp -->
-<sub>Live figures, rebuilt 2026-12-01.</sub>
+<sub>Live figures, rebuilt 2026-12-02.</sub>
 <!-- /auto:stamp -->
 
 <!-- auto:npm -->
@@ -22,7 +22,7 @@ Three ecosystems I crawl on a schedule, so the answer is already sitting there w
 **[hass-breakage-radar](https://github.com/Booyaka101/hass-breakage-radar)**. Which of your Home Assistant custom integrations stop working, and in which future release. Crawls every HACS integration daily for deprecated HA APIs, and ships a HACS-installable integration that reports on your own box. [Live dashboard](https://booyaka101.github.io/hass-breakage-radar/).
 
 <!-- auto:radar -->
-> Today's crawl checked **7,528** HACS integrations against core 2027.1 and found **3,005** deprecation hits across **1,410** repos. **6,209** are clean. Next up: **1** break in Home Assistant 2026.12.
+> Today's crawl checked **7,527** HACS integrations against core 2027.1 and found **3,013** deprecation hits across **1,409** repos. **6,210** are clean. Next up: **1** break in Home Assistant 2026.12.
 <!-- /auto:radar -->
 
 <picture>
@@ -67,7 +67,7 @@ Three ecosystems I crawl on a schedule, so the answer is already sitting there w
 ### Upstream
 
 <!-- auto:upstream -->
-When I depend on something and hit a real bug, I send the fix back. **15 merged PRs across 14 projects**, including core, nvim-lspconfig, sqlfluff (2), awesome-nodejs-security, minijinja, this-week-in-rust, soccerdata, aeon, default, awesome-mcp-devtools. 9 more open.
+When I depend on something and hit a real bug, I send the fix back. **10 merged PRs across 10 projects**, including core, nvim-lspconfig, sqlfluff, awesome-nodejs-security, this-week-in-rust, default, awesome-mcp-devtools, Library, detritus, blueline. 6 more open.
 <!-- /auto:upstream -->
 
 [Every PR I've opened](https://github.com/issues?q=author%3ABooyaka101+is%3Apr) · [issues I've filed](https://github.com/issues?q=author%3ABooyaka101+is%3Aissue+-author%3Aapp%2Fgithub-actions)

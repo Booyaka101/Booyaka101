@@ -15,7 +15,7 @@
   "v9": "9.39.5"
  },
  "fable": null,
- "generated_utc": "2026-12-01T11:15:40+00:00",
+ "generated_utc": "2026-12-02T11:16:03+00:00",
  "npm": {
   "each": {
    "@booyaka/mcp-vet": 212,
@@ -43,7 +43,7 @@
   "weekly": 1182
  },
  "radar": {
-  "affected": 1410,
+  "affected": 1409,
   "buckets": [
    [
     "2026.12",
@@ -59,11 +59,11 @@
    ],
    [
     "2027.7",
-    22
+    21
    ],
    [
     "2027.8",
-    940
+    939
    ],
    [
     "2027.9",
@@ -74,23 +74,27 @@
     173
    ],
    [
+    "2027.11",
+    1
+   ],
+   [
     "2027.12",
     82
    ]
   ],
-  "clean": 6209,
+  "clean": 6210,
   "core": "2027.1",
-  "findings": 3005,
-  "generated": "2026-12-01T03:44:04Z",
+  "findings": 3013,
+  "generated": "2026-12-02T10:59:42Z",
   "next_count": 1,
   "next_release": "2026.12",
-  "rules": 157,
-  "scanned": 7528
+  "rules": 177,
+  "scanned": 7527
  },
  "upstream": {
-  "merged": 15,
-  "open": 9,
-  "projects": 14,
+  "merged": 10,
+  "open": 6,
+  "projects": 10,
   "top": [
    [
     "home-assistant/core",
@@ -102,26 +106,14 @@
    ],
    [
     "sqlfluff/sqlfluff",
-    2
+    1
    ],
    [
     "lirantal/awesome-nodejs-security",
     1
    ],
    [
-    "mitsuhiko/minijinja",
-    1
-   ],
-   [
     "rust-lang/this-week-in-rust",
-    1
-   ],
-   [
-    "probberechts/soccerdata",
-    1
-   ],
-   [
-    "aeon-toolkit/aeon",
     1
    ],
    [
@@ -138,10 +130,6 @@
    ],
    [
     "benitogf/detritus",
-    1
-   ],
-   [
-    "benitogf/pivot",
     1
    ],
    [
