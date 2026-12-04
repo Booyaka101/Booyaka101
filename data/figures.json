@@ -15,7 +15,7 @@
   "v9": "9.39.5"
  },
  "fable": null,
- "generated_utc": "2026-12-03T11:15:51+00:00",
+ "generated_utc": "2026-12-04T11:11:25+00:00",
  "npm": {
   "each": {
    "@booyaka/mcp-vet": 362,
@@ -43,19 +43,19 @@
   "weekly": 1164
  },
  "radar": {
-  "affected": 1442,
+  "affected": 1468,
   "buckets": [
    [
     "2027.5",
-    52
+    51
    ],
    [
     "2027.6",
-    43
+    41
    ],
    [
     "2027.7",
-    22
+    24
    ],
    [
     "2027.8",
@@ -71,25 +71,25 @@
    ],
    [
     "2027.11",
-    32
+    60
    ],
    [
     "2027.12",
-    82
+    81
    ]
   ],
-  "clean": 6181,
+  "clean": 6155,
   "core": "2027.1",
-  "findings": 3146,
-  "generated": "2026-12-03T03:35:58Z",
-  "next_count": 52,
+  "findings": 3269,
+  "generated": "2026-12-04T03:25:59Z",
+  "next_count": 51,
   "next_release": "2027.5",
   "rules": 175,
   "scanned": 7528
  },
  "upstream": {
   "merged": 8,
-  "open": 6,
+  "open": 5,
   "projects": 8,
   "top": [
    [
