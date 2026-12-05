@@ -15,35 +15,35 @@
   "v9": "9.39.5"
  },
  "fable": null,
- "generated_utc": "2026-12-04T11:11:25+00:00",
+ "generated_utc": "2026-12-05T11:09:47+00:00",
  "npm": {
   "each": {
-   "@booyaka/mcp-vet": 362,
-   "actions-attic": 12,
-   "agent-plugins-conformance-kit": 20,
+   "@booyaka/mcp-vet": 225,
+   "actions-attic": 219,
+   "agent-plugins-conformance-kit": 13,
    "cargo-witness": 10,
-   "cse-bridge": 8,
-   "eslint10-matrix": 6,
-   "gemcatch": 9,
-   "grok-loop-kit": 19,
-   "grokscope": 18,
-   "mcp-app-debug": 33,
-   "npm-script-lens": 353,
-   "pal-schema-collect": 5,
-   "pmpt-eject": 6,
-   "pnpm11-ci-guard": 8,
-   "runner-drift": 145,
-   "studio-os": 6,
-   "ts7-compat-guard": 80,
-   "wow-secret-lint": 64
+   "cse-bridge": 13,
+   "eslint10-matrix": 21,
+   "gemcatch": 20,
+   "grok-loop-kit": 21,
+   "grokscope": 32,
+   "mcp-app-debug": 37,
+   "npm-script-lens": 304,
+   "pal-schema-collect": 12,
+   "pmpt-eject": 7,
+   "pnpm11-ci-guard": 29,
+   "runner-drift": 132,
+   "studio-os": 9,
+   "ts7-compat-guard": 119,
+   "wow-secret-lint": 93
   },
   "packages": 18,
-  "top": "@booyaka/mcp-vet",
-  "top_n": 362,
-  "weekly": 1164
+  "top": "npm-script-lens",
+  "top_n": 304,
+  "weekly": 1316
  },
  "radar": {
-  "affected": 1468,
+  "affected": 1478,
   "buckets": [
    [
     "2027.5",
@@ -59,11 +59,11 @@
    ],
    [
     "2027.8",
-    942
+    933
    ],
    [
     "2027.9",
-    96
+    98
    ],
    [
     "2027.10",
@@ -71,33 +71,29 @@
    ],
    [
     "2027.11",
-    60
+    78
    ],
    [
     "2027.12",
-    81
+    80
    ]
   ],
-  "clean": 6155,
+  "clean": 6145,
   "core": "2027.1",
-  "findings": 3269,
-  "generated": "2026-12-04T03:25:59Z",
+  "findings": 3351,
+  "generated": "2026-12-05T03:27:46Z",
   "next_count": 51,
   "next_release": "2027.5",
   "rules": 175,
-  "scanned": 7528
+  "scanned": 7527
  },
  "upstream": {
-  "merged": 8,
-  "open": 5,
-  "projects": 8,
+  "merged": 5,
+  "open": 6,
+  "projects": 5,
   "top": [
    [
     "home-assistant/core",
-    1
-   ],
-   [
-    "neovim/nvim-lspconfig",
     1
    ],
    [
@@ -105,15 +101,7 @@
     1
    ],
    [
-    "rust-lang/this-week-in-rust",
-    1
-   ],
-   [
     "hacs/default",
-    1
-   ],
-   [
-    "punkpeye/awesome-mcp-devtools",
     1
    ],
    [
