@@ -8,11 +8,11 @@ Hong Kong. I build guardrails for dependency and toolchain risk, plus local AI p
 </picture>
 
 <!-- auto:stamp -->
-<sub>Live figures, rebuilt 2026-12-06.</sub>
+<sub>Live figures, rebuilt 2026-12-07.</sub>
 <!-- /auto:stamp -->
 
 <!-- auto:npm -->
-> The packages I publish are pulling **3,097** installs a week between **18** of them, most of it `@booyaka/mcp-vet` at 499.
+> The packages I publish are pulling **3,488** installs a week between **18** of them, most of it `@booyaka/mcp-vet` at 488.
 <!-- /auto:npm -->
 
 ### Ecosystem watch
