@@ -15,7 +15,7 @@
   "v9": "9.39.5"
  },
  "fable": null,
- "generated_utc": "2026-12-07T11:11:59+00:00",
+ "generated_utc": "2026-12-08T11:11:25+00:00",
  "npm": {
   "each": {
    "@booyaka/mcp-vet": 488,
@@ -43,7 +43,7 @@
   "weekly": 3488
  },
  "radar": {
-  "affected": 1482,
+  "affected": 1505,
   "buckets": [
    [
     "2027.5",
@@ -59,38 +59,38 @@
    ],
    [
     "2027.8",
-    922
+    918
    ],
    [
     "2027.9",
-    97
-   ],
-   [
-    "2027.10",
-    173
-   ],
-   [
-    "2027.11",
     96
    ],
    [
+    "2027.10",
+    176
+   ],
+   [
+    "2027.11",
+    122
+   ],
+   [
     "2027.12",
-    78
+    77
    ]
   ],
-  "clean": 6141,
+  "clean": 6120,
   "core": "2027.1",
-  "findings": 3390,
-  "generated": "2026-12-06T03:41:13Z",
+  "findings": 3492,
+  "generated": "2026-12-08T03:31:21Z",
   "next_count": 51,
   "next_release": "2027.5",
-  "rules": 175,
+  "rules": 179,
   "scanned": 7526
  },
  "upstream": {
-  "merged": 5,
+  "merged": 4,
   "open": 5,
-  "projects": 5,
+  "projects": 4,
   "top": [
    [
     "home-assistant/core",
@@ -98,10 +98,6 @@
    ],
    [
     "lirantal/awesome-nodejs-security",
-    1
-   ],
-   [
-    "hacs/default",
     1
    ],
    [

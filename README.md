@@ -8,7 +8,7 @@ Hong Kong. I build guardrails for dependency and toolchain risk, plus local AI p
 </picture>
 
 <!-- auto:stamp -->
-<sub>Live figures, rebuilt 2026-12-07.</sub>
+<sub>Live figures, rebuilt 2026-12-08.</sub>
 <!-- /auto:stamp -->
 
 <!-- auto:npm -->
@@ -22,7 +22,7 @@ Three ecosystems I crawl on a schedule, so the answer is already sitting there w
 **[hass-breakage-radar](https://github.com/Booyaka101/hass-breakage-radar)**. Which of your Home Assistant custom integrations stop working, and in which future release. Crawls every HACS integration daily for deprecated HA APIs, and ships a HACS-installable integration that reports on your own box. [Live dashboard](https://booyaka101.github.io/hass-breakage-radar/).
 
 <!-- auto:radar -->
-> Today's crawl checked **7,526** HACS integrations against core 2027.1 and found **3,390** deprecation hits across **1,482** repos. **6,141** are clean. Next up: **51** break in Home Assistant 2027.5.
+> Today's crawl checked **7,526** HACS integrations against core 2027.1 and found **3,492** deprecation hits across **1,505** repos. **6,120** are clean. Next up: **51** break in Home Assistant 2027.5.
 <!-- /auto:radar -->
 
 <picture>
@@ -67,7 +67,7 @@ Three ecosystems I crawl on a schedule, so the answer is already sitting there w
 ### Upstream
 
 <!-- auto:upstream -->
-When I depend on something and hit a real bug, I send the fix back. **5 merged PRs across 5 projects**, including core, awesome-nodejs-security, default, Library, blueline. 5 more open.
+When I depend on something and hit a real bug, I send the fix back. **4 merged PRs across 4 projects**, including core, awesome-nodejs-security, Library, blueline. 5 more open.
 <!-- /auto:upstream -->
 
 [Every PR I've opened](https://github.com/issues?q=author%3ABooyaka101+is%3Apr) · [issues I've filed](https://github.com/issues?q=author%3ABooyaka101+is%3Aissue+-author%3Aapp%2Fgithub-actions)
