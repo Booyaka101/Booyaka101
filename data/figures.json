@@ -4,7 +4,7 @@
   "scripted": 37,
   "top_downloads": 0,
   "top_name": null,
-  "total": 3750
+  "total": 3810
  },
  "eslint": {
   "broke": 6,
@@ -15,35 +15,35 @@
   "v9": "9.39.5"
  },
  "fable": null,
- "generated_utc": "2026-12-12T11:11:41+00:00",
+ "generated_utc": "2026-12-13T11:11:52+00:00",
  "npm": {
   "each": {
-   "@booyaka/mcp-vet": 1367,
-   "actions-attic": 265,
-   "agent-plugins-conformance-kit": 47,
-   "cargo-witness": 34,
-   "cse-bridge": 257,
-   "eslint10-matrix": 11,
-   "gemcatch": 1061,
-   "grok-loop-kit": 187,
-   "grokscope": 260,
-   "mcp-app-debug": 487,
-   "npm-script-lens": 713,
-   "pal-schema-collect": 17,
+   "@booyaka/mcp-vet": 1158,
+   "actions-attic": 266,
+   "agent-plugins-conformance-kit": 33,
+   "cargo-witness": 27,
+   "cse-bridge": 59,
+   "eslint10-matrix": 16,
+   "gemcatch": 713,
+   "grok-loop-kit": 190,
+   "grokscope": 270,
+   "mcp-app-debug": 476,
+   "npm-script-lens": 577,
+   "pal-schema-collect": 19,
    "pmpt-eject": 7,
-   "pnpm11-ci-guard": 235,
-   "runner-drift": 198,
-   "studio-os": 461,
-   "ts7-compat-guard": 344,
-   "wow-secret-lint": 344
+   "pnpm11-ci-guard": 61,
+   "runner-drift": 165,
+   "studio-os": 462,
+   "ts7-compat-guard": 150,
+   "wow-secret-lint": 109
   },
   "packages": 18,
   "top": "@booyaka/mcp-vet",
-  "top_n": 1367,
-  "weekly": 6295
+  "top_n": 1158,
+  "weekly": 4758
  },
  "radar": {
-  "affected": 1546,
+  "affected": 1552,
   "buckets": [
    [
     "2027.5",
@@ -51,57 +51,53 @@
    ],
    [
     "2027.6",
-    40
+    41
    ],
    [
     "2027.7",
-    24
+    23
    ],
    [
     "2027.8",
-    910
+    904
    ],
    [
     "2027.9",
-    98
+    99
    ],
    [
     "2027.10",
-    184
+    186
    ],
    [
     "2027.11",
-    160
+    165
    ],
    [
     "2027.12",
-    69
+    65
    ],
    [
     "2028.2",
-    13
+    21
    ]
   ],
-  "clean": 6124,
+  "clean": 6115,
   "core": "2027.1",
-  "findings": 3638,
-  "generated": "2026-12-12T03:37:07Z",
+  "findings": 3720,
+  "generated": "2026-12-13T03:45:24Z",
   "next_count": 48,
   "next_release": "2027.5",
-  "rules": 583,
-  "scanned": 7673
+  "rules": 581,
+  "scanned": 7670
  },
  "upstream": {
-  "merged": 4,
+  "merged": 3,
   "open": 5,
-  "projects": 4,
+  "projects": 3,
   "top": [
    [
     "home-assistant/core",
-    1
-   ],
-   [
-    "lirantal/awesome-nodejs-security",
     1
    ],
    [
