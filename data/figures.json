@@ -15,43 +15,43 @@
   "v9": "9.39.5"
  },
  "fable": null,
- "generated_utc": "2026-12-13T11:11:52+00:00",
+ "generated_utc": "2026-12-14T11:14:36+00:00",
  "npm": {
   "each": {
-   "@booyaka/mcp-vet": 1158,
-   "actions-attic": 266,
+   "@booyaka/mcp-vet": 1328,
+   "actions-attic": 258,
    "agent-plugins-conformance-kit": 33,
-   "cargo-witness": 27,
-   "cse-bridge": 59,
-   "eslint10-matrix": 16,
-   "gemcatch": 713,
-   "grok-loop-kit": 190,
-   "grokscope": 270,
-   "mcp-app-debug": 476,
-   "npm-script-lens": 577,
-   "pal-schema-collect": 19,
-   "pmpt-eject": 7,
-   "pnpm11-ci-guard": 61,
-   "runner-drift": 165,
+   "cargo-witness": 28,
+   "cse-bridge": 53,
+   "eslint10-matrix": 26,
+   "gemcatch": 697,
+   "grok-loop-kit": 69,
+   "grokscope": 66,
+   "mcp-app-debug": 481,
+   "npm-script-lens": 572,
+   "pal-schema-collect": 21,
+   "pmpt-eject": 8,
+   "pnpm11-ci-guard": 47,
+   "runner-drift": 160,
    "studio-os": 462,
-   "ts7-compat-guard": 150,
-   "wow-secret-lint": 109
+   "ts7-compat-guard": 126,
+   "wow-secret-lint": 117
   },
   "packages": 18,
   "top": "@booyaka/mcp-vet",
-  "top_n": 1158,
-  "weekly": 4758
+  "top_n": 1328,
+  "weekly": 4552
  },
  "radar": {
-  "affected": 1552,
+  "affected": 1566,
   "buckets": [
    [
     "2027.5",
-    48
+    47
    ],
    [
     "2027.6",
-    41
+    39
    ],
    [
     "2027.7",
@@ -59,19 +59,19 @@
    ],
    [
     "2027.8",
-    904
+    902
    ],
    [
     "2027.9",
-    99
+    100
    ],
    [
     "2027.10",
-    186
+    188
    ],
    [
     "2027.11",
-    165
+    174
    ],
    [
     "2027.12",
@@ -79,14 +79,14 @@
    ],
    [
     "2028.2",
-    21
+    28
    ]
   ],
-  "clean": 6115,
+  "clean": 6104,
   "core": "2027.1",
-  "findings": 3720,
-  "generated": "2026-12-13T03:45:24Z",
-  "next_count": 48,
+  "findings": 3766,
+  "generated": "2026-12-14T03:56:09Z",
+  "next_count": 47,
   "next_release": "2027.5",
   "rules": 581,
   "scanned": 7670
