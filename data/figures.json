@@ -4,7 +4,7 @@
   "scripted": 37,
   "top_downloads": 0,
   "top_name": null,
-  "total": 3810
+  "total": 3839
  },
  "eslint": {
   "broke": 6,
@@ -15,35 +15,35 @@
   "v9": "9.39.5"
  },
  "fable": null,
- "generated_utc": "2026-12-19T11:08:29+00:00",
+ "generated_utc": "2026-12-20T11:08:35+00:00",
  "npm": {
   "each": {
-   "@booyaka/mcp-vet": 795,
-   "actions-attic": 318,
-   "agent-plugins-conformance-kit": 38,
-   "cargo-witness": 82,
-   "cse-bridge": 106,
-   "eslint10-matrix": 67,
-   "gemcatch": 496,
-   "grok-loop-kit": 74,
-   "grokscope": 121,
-   "mcp-app-debug": 163,
-   "npm-script-lens": 743,
-   "pal-schema-collect": 39,
+   "@booyaka/mcp-vet": 742,
+   "actions-attic": 308,
+   "agent-plugins-conformance-kit": 35,
+   "cargo-witness": 74,
+   "cse-bridge": 270,
+   "eslint10-matrix": 60,
+   "gemcatch": 478,
+   "grok-loop-kit": 72,
+   "grokscope": 115,
+   "mcp-app-debug": 149,
+   "npm-script-lens": 725,
+   "pal-schema-collect": 36,
    "pmpt-eject": 13,
-   "pnpm11-ci-guard": 314,
-   "runner-drift": 187,
-   "studio-os": 139,
-   "ts7-compat-guard": 217,
-   "wow-secret-lint": 316
+   "pnpm11-ci-guard": 316,
+   "runner-drift": 189,
+   "studio-os": 129,
+   "ts7-compat-guard": 202,
+   "wow-secret-lint": 334
   },
   "packages": 18,
   "top": "@booyaka/mcp-vet",
-  "top_n": 795,
-  "weekly": 4228
+  "top_n": 742,
+  "weekly": 4247
  },
  "radar": {
-  "affected": 1697,
+  "affected": 1708,
   "buckets": [
    [
     "2027.1",
@@ -59,15 +59,15 @@
    ],
    [
     "2027.7",
-    25
+    24
    ],
    [
     "2027.8",
-    946
+    947
    ],
    [
     "2027.9",
-    106
+    105
    ],
    [
     "2027.10",
@@ -75,7 +75,7 @@
    ],
    [
     "2027.11",
-    225
+    235
    ],
    [
     "2027.12",
@@ -83,16 +83,16 @@
    ],
    [
     "2028.2",
-    51
+    53
    ]
   ],
-  "clean": 6439,
+  "clean": 6428,
   "core": "2027.1",
-  "findings": 4201,
-  "generated": "2026-12-19T03:39:17Z",
+  "findings": 4256,
+  "generated": "2026-12-20T03:34:18Z",
   "next_count": 2,
   "next_release": "2027.1",
-  "rules": 602,
+  "rules": 603,
   "scanned": 8136
  },
  "upstream": {
