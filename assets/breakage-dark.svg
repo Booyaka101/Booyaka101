@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="620" height="200" viewBox="0 0 620 200" role="img" aria-label="When HACS integrations first break: 2027.1 2; 2027.5 45; 2027.6 39; 2027.7 24; 2027.8 947; 2027.9 105; 2027.10 200; 2027.11 235; 2027.12 58; 2028.2 53">
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="200" viewBox="0 0 620 200" role="img" aria-label="When HACS integrations first break: 2027.1 2; 2027.5 45; 2027.6 39; 2027.7 24; 2027.8 944; 2027.9 105; 2027.10 199; 2027.11 244; 2027.12 57; 2028.2 55">
 <rect width="620" height="200" rx="8" fill="#05060a" stroke="#1a1e28"/>
 <text x="22" y="26" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#d6dbe6" font-weight="600">When your HACS integrations first break</text>
-<text x="22" y="43" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#8a93a6">1,708 affected, measured against Home Assistant 2027.1</text>
+<text x="22" y="43" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#8a93a6">1,714 affected, measured against Home Assistant 2027.1</text>
 <path d="M38.8,168 V168.0 a2.0,2.0 0 0 1 2.0,-2.0 h20.0 a2.0,2.0 0 0 1 2.0,2.0 V168 Z" fill="#4fb3ff"/>
 <text x="51" y="158" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#d6dbe6" font-weight="600">2</text>
 <text x="51" y="186" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#8a93a6">2027.1</text>
@@ -15,22 +15,22 @@
 <text x="224" y="157" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#d6dbe6" font-weight="600">24</text>
 <text x="224" y="186" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#8a93a6">2027.7</text>
 <path d="M269.2,168 V62.0 a4.0,4.0 0 0 1 4.0,-4.0 h16.0 a4.0,4.0 0 0 1 4.0,4.0 V168 Z" fill="#4fb3ff"/>
-<text x="281" y="50" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#d6dbe6" font-weight="600">947</text>
+<text x="281" y="50" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#d6dbe6" font-weight="600">944</text>
 <text x="281" y="186" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#8a93a6">2027.8</text>
 <path d="M326.8,168 V159.8 a4.0,4.0 0 0 1 4.0,-4.0 h16.0 a4.0,4.0 0 0 1 4.0,4.0 V168 Z" fill="#4fb3ff"/>
 <text x="339" y="148" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#d6dbe6" font-weight="600">105</text>
 <text x="339" y="186" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#8a93a6">2027.9</text>
 <path d="M384.4,168 V148.8 a4.0,4.0 0 0 1 4.0,-4.0 h16.0 a4.0,4.0 0 0 1 4.0,4.0 V168 Z" fill="#4fb3ff"/>
-<text x="396" y="137" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#d6dbe6" font-weight="600">200</text>
+<text x="396" y="137" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#d6dbe6" font-weight="600">199</text>
 <text x="396" y="186" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#8a93a6">2027.10</text>
-<path d="M442.0,168 V144.7 a4.0,4.0 0 0 1 4.0,-4.0 h16.0 a4.0,4.0 0 0 1 4.0,4.0 V168 Z" fill="#4fb3ff"/>
-<text x="454" y="133" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#d6dbe6" font-weight="600">235</text>
+<path d="M442.0,168 V143.6 a4.0,4.0 0 0 1 4.0,-4.0 h16.0 a4.0,4.0 0 0 1 4.0,4.0 V168 Z" fill="#4fb3ff"/>
+<text x="454" y="132" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#d6dbe6" font-weight="600">244</text>
 <text x="454" y="186" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#8a93a6">2027.11</text>
-<path d="M499.6,168 V165.3 a4.0,4.0 0 0 1 4.0,-4.0 h16.0 a4.0,4.0 0 0 1 4.0,4.0 V168 Z" fill="#4fb3ff"/>
-<text x="512" y="153" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#d6dbe6" font-weight="600">58</text>
+<path d="M499.6,168 V165.4 a4.0,4.0 0 0 1 4.0,-4.0 h16.0 a4.0,4.0 0 0 1 4.0,4.0 V168 Z" fill="#4fb3ff"/>
+<text x="512" y="153" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#d6dbe6" font-weight="600">57</text>
 <text x="512" y="186" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#8a93a6">2027.12</text>
-<path d="M557.2,168 V165.8 a4.0,4.0 0 0 1 4.0,-4.0 h16.0 a4.0,4.0 0 0 1 4.0,4.0 V168 Z" fill="#4fb3ff"/>
-<text x="569" y="154" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#d6dbe6" font-weight="600">53</text>
+<path d="M557.2,168 V165.6 a4.0,4.0 0 0 1 4.0,-4.0 h16.0 a4.0,4.0 0 0 1 4.0,4.0 V168 Z" fill="#4fb3ff"/>
+<text x="569" y="154" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#d6dbe6" font-weight="600">55</text>
 <text x="569" y="186" text-anchor="middle" font-family="ui-monospace,'Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#8a93a6">2028.2</text>
 <line x1="22" y1="168" x2="598" y2="168" stroke="#1a1e28"/>
 </svg>
