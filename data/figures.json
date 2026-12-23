@@ -1,6 +1,6 @@
 {
  "census": {
-  "high": 27,
+  "high": 26,
   "scripted": 37,
   "top_downloads": 0,
   "top_name": null,
@@ -15,7 +15,7 @@
   "v9": "9.39.5"
  },
  "fable": null,
- "generated_utc": "2026-12-22T11:10:03+00:00",
+ "generated_utc": "2026-12-23T11:10:13+00:00",
  "npm": {
   "each": {
    "@booyaka/mcp-vet": 773,
@@ -47,7 +47,7 @@
   "buckets": [
    [
     "2027.1",
-    2
+    3
    ],
    [
     "2027.5",
@@ -63,11 +63,11 @@
    ],
    [
     "2027.8",
-    942
+    935
    ],
    [
     "2027.9",
-    105
+    104
    ],
    [
     "2027.10",
@@ -75,25 +75,25 @@
    ],
    [
     "2027.11",
-    244
+    248
    ],
    [
     "2027.12",
-    57
+    54
    ],
    [
     "2028.2",
-    55
+    61
    ]
   ],
-  "clean": 6423,
+  "clean": 6422,
   "core": "2027.1",
-  "findings": 4275,
-  "generated": "2026-12-22T03:46:11Z",
-  "next_count": 2,
+  "findings": 4292,
+  "generated": "2026-12-23T03:58:53Z",
+  "next_count": 3,
   "next_release": "2027.1",
   "rules": 604,
-  "scanned": 8136
+  "scanned": 8135
  },
  "upstream": {
   "merged": 3,
