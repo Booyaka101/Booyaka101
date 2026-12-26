@@ -8,11 +8,11 @@ Hong Kong. I build guardrails for dependency and toolchain risk, plus local AI p
 </picture>
 
 <!-- auto:stamp -->
-<sub>Live figures, rebuilt 2026-12-25.</sub>
+<sub>Live figures, rebuilt 2026-12-26.</sub>
 <!-- /auto:stamp -->
 
 <!-- auto:npm -->
-> The packages I publish are pulling **6,550** installs a week between **18** of them, most of it `npm-script-lens` at 1,030.
+> The packages I publish are pulling **6,929** installs a week between **18** of them, most of it `npm-script-lens` at 1,183.
 <!-- /auto:npm -->
 
 ### Ecosystem watch
@@ -22,7 +22,7 @@ Three ecosystems I crawl on a schedule, so the answer is already sitting there w
 **[hass-breakage-radar](https://github.com/Booyaka101/hass-breakage-radar)**. Which of your Home Assistant custom integrations stop working, and in which future release. Crawls every HACS integration daily for deprecated HA APIs, and ships a HACS-installable integration that reports on your own box. [Live dashboard](https://booyaka101.github.io/hass-breakage-radar/).
 
 <!-- auto:radar -->
-> Today's crawl checked **8,135** HACS integrations against core 2027.1 and found **4,287** deprecation hits across **1,710** repos. **6,425** are clean. Next up: **7** break in Home Assistant 2027.1.
+> Today's crawl checked **8,135** HACS integrations against core 2027.1 and found **4,347** deprecation hits across **1,713** repos. **6,421** are clean. Next up: **7** break in Home Assistant 2027.1.
 <!-- /auto:radar -->
 
 <picture>
