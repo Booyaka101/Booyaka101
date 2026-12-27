@@ -4,7 +4,7 @@
   "scripted": 37,
   "top_downloads": 0,
   "top_name": null,
-  "total": 3839
+  "total": 3880
  },
  "eslint": {
   "broke": 6,
@@ -15,35 +15,35 @@
   "v9": "9.39.5"
  },
  "fable": null,
- "generated_utc": "2026-12-26T11:08:33+00:00",
+ "generated_utc": "2026-12-27T11:09:59+00:00",
  "npm": {
   "each": {
-   "@booyaka/mcp-vet": 395,
-   "actions-attic": 442,
-   "agent-plugins-conformance-kit": 245,
-   "cargo-witness": 436,
-   "cse-bridge": 265,
-   "eslint10-matrix": 422,
-   "gemcatch": 363,
-   "grok-loop-kit": 453,
-   "grokscope": 35,
-   "mcp-app-debug": 302,
-   "npm-script-lens": 1183,
-   "pal-schema-collect": 453,
-   "pmpt-eject": 412,
-   "pnpm11-ci-guard": 458,
-   "runner-drift": 397,
-   "studio-os": 44,
-   "ts7-compat-guard": 279,
-   "wow-secret-lint": 345
+   "@booyaka/mcp-vet": 404,
+   "actions-attic": 436,
+   "agent-plugins-conformance-kit": 253,
+   "cargo-witness": 443,
+   "cse-bridge": 318,
+   "eslint10-matrix": 624,
+   "gemcatch": 364,
+   "grok-loop-kit": 664,
+   "grokscope": 44,
+   "mcp-app-debug": 492,
+   "npm-script-lens": 1465,
+   "pal-schema-collect": 458,
+   "pmpt-eject": 413,
+   "pnpm11-ci-guard": 470,
+   "runner-drift": 446,
+   "studio-os": 257,
+   "ts7-compat-guard": 278,
+   "wow-secret-lint": 314
   },
   "packages": 18,
   "top": "npm-script-lens",
-  "top_n": 1183,
-  "weekly": 6929
+  "top_n": 1465,
+  "weekly": 8143
  },
  "radar": {
-  "affected": 1713,
+  "affected": 1717,
   "buckets": [
    [
     "2027.1",
@@ -51,7 +51,7 @@
    ],
    [
     "2027.5",
-    47
+    45
    ],
    [
     "2027.6",
@@ -63,41 +63,41 @@
    ],
    [
     "2027.8",
-    927
+    920
    ],
    [
     "2027.9",
-    102
+    103
    ],
    [
     "2027.10",
-    200
+    199
    ],
    [
     "2027.11",
-    240
+    239
    ],
    [
     "2027.12",
-    50
+    59
    ],
    [
     "2028.2",
-    77
+    82
    ]
   ],
-  "clean": 6421,
+  "clean": 6410,
   "core": "2027.1",
-  "findings": 4347,
-  "generated": "2026-12-26T03:35:10Z",
+  "findings": 4407,
+  "generated": "2026-12-27T03:44:15Z",
   "next_count": 7,
   "next_release": "2027.1",
-  "rules": 605,
-  "scanned": 8135
+  "rules": 630,
+  "scanned": 8128
  },
  "upstream": {
   "merged": 1,
-  "open": 5,
+  "open": 2,
   "projects": 1,
   "top": [
    [
