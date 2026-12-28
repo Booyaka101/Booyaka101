@@ -8,11 +8,11 @@ Hong Kong. I build guardrails for dependency and toolchain risk, plus local AI p
 </picture>
 
 <!-- auto:stamp -->
-<sub>Live figures, rebuilt 2026-12-27.</sub>
+<sub>Live figures, rebuilt 2026-12-28.</sub>
 <!-- /auto:stamp -->
 
 <!-- auto:npm -->
-> The packages I publish are pulling **8,143** installs a week between **18** of them, most of it `npm-script-lens` at 1,465.
+> The packages I publish are pulling **6,409** installs a week between **18** of them, most of it `npm-script-lens` at 1,209.
 <!-- /auto:npm -->
 
 ### Ecosystem watch
@@ -22,7 +22,7 @@ Three ecosystems I crawl on a schedule, so the answer is already sitting there w
 **[hass-breakage-radar](https://github.com/Booyaka101/hass-breakage-radar)**. Which of your Home Assistant custom integrations stop working, and in which future release. Crawls every HACS integration daily for deprecated HA APIs, and ships a HACS-installable integration that reports on your own box. [Live dashboard](https://booyaka101.github.io/hass-breakage-radar/).
 
 <!-- auto:radar -->
-> Today's crawl checked **8,128** HACS integrations against core 2027.1 and found **4,407** deprecation hits across **1,717** repos. **6,410** are clean. Next up: **7** break in Home Assistant 2027.1.
+> Today's crawl checked **8,128** HACS integrations against core 2027.1 and found **4,450** deprecation hits across **1,732** repos. **6,395** are clean. Next up: **8** break in Home Assistant 2027.1.
 <!-- /auto:radar -->
 
 <picture>
@@ -67,7 +67,7 @@ Three ecosystems I crawl on a schedule, so the answer is already sitting there w
 ### Upstream
 
 <!-- auto:upstream -->
-When I depend on something and hit a real bug, I send the fix back. **1 merged PRs across 1 projects**, including Library. 2 more open.
+When I depend on something and hit a real bug, I send the fix back. **2 merged PRs across 2 projects**, including nvim-lspconfig, Library. 2 more open.
 <!-- /auto:upstream -->
 
 [Every PR I've opened](https://github.com/issues?q=author%3ABooyaka101+is%3Apr) · [issues I've filed](https://github.com/issues?q=author%3ABooyaka101+is%3Aissue+-author%3Aapp%2Fgithub-actions)
