@@ -15,39 +15,39 @@
   "v9": "9.39.5"
  },
  "fable": null,
- "generated_utc": "2026-12-28T11:10:45+00:00",
+ "generated_utc": "2026-12-29T11:10:09+00:00",
  "npm": {
   "each": {
-   "@booyaka/mcp-vet": 257,
-   "actions-attic": 287,
-   "agent-plugins-conformance-kit": 92,
-   "cargo-witness": 282,
-   "cse-bridge": 322,
-   "eslint10-matrix": 451,
-   "gemcatch": 232,
-   "grok-loop-kit": 496,
-   "grokscope": 272,
-   "mcp-app-debug": 318,
-   "npm-script-lens": 1209,
-   "pal-schema-collect": 262,
-   "pmpt-eject": 238,
-   "pnpm11-ci-guard": 307,
-   "runner-drift": 413,
-   "studio-os": 478,
-   "ts7-compat-guard": 130,
-   "wow-secret-lint": 363
+   "@booyaka/mcp-vet": 268,
+   "actions-attic": 93,
+   "agent-plugins-conformance-kit": 83,
+   "cargo-witness": 94,
+   "cse-bridge": 321,
+   "eslint10-matrix": 462,
+   "gemcatch": 590,
+   "grok-loop-kit": 316,
+   "grokscope": 283,
+   "mcp-app-debug": 326,
+   "npm-script-lens": 1206,
+   "pal-schema-collect": 61,
+   "pmpt-eject": 55,
+   "pnpm11-ci-guard": 116,
+   "runner-drift": 414,
+   "studio-os": 504,
+   "ts7-compat-guard": 120,
+   "wow-secret-lint": 396
   },
   "packages": 18,
   "top": "npm-script-lens",
-  "top_n": 1209,
-  "weekly": 6409
+  "top_n": 1206,
+  "weekly": 5708
  },
  "radar": {
-  "affected": 1732,
+  "affected": 1762,
   "buckets": [
    [
     "2027.1",
-    8
+    9
    ],
    [
     "2027.5",
@@ -63,37 +63,37 @@
    ],
    [
     "2027.8",
-    920
+    929
    ],
    [
     "2027.9",
-    104
+    106
    ],
    [
     "2027.10",
-    202
+    205
    ],
    [
     "2027.11",
-    238
+    240
    ],
    [
     "2027.12",
-    67
+    75
    ],
    [
     "2028.2",
-    85
+    90
    ]
   ],
-  "clean": 6395,
+  "clean": 6516,
   "core": "2027.1",
-  "findings": 4450,
-  "generated": "2026-12-28T03:38:52Z",
-  "next_count": 8,
+  "findings": 4521,
+  "generated": "2026-12-29T03:56:28Z",
+  "next_count": 9,
   "next_release": "2027.1",
   "rules": 630,
-  "scanned": 8128
+  "scanned": 8281
  },
  "upstream": {
   "merged": 2,
