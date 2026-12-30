@@ -15,39 +15,39 @@
   "v9": "9.39.5"
  },
  "fable": null,
- "generated_utc": "2026-12-29T11:10:09+00:00",
+ "generated_utc": "2026-12-30T11:10:13+00:00",
  "npm": {
   "each": {
-   "@booyaka/mcp-vet": 268,
-   "actions-attic": 93,
-   "agent-plugins-conformance-kit": 83,
-   "cargo-witness": 94,
-   "cse-bridge": 321,
-   "eslint10-matrix": 462,
-   "gemcatch": 590,
-   "grok-loop-kit": 316,
-   "grokscope": 283,
-   "mcp-app-debug": 326,
-   "npm-script-lens": 1206,
-   "pal-schema-collect": 61,
-   "pmpt-eject": 55,
-   "pnpm11-ci-guard": 116,
-   "runner-drift": 414,
-   "studio-os": 504,
+   "@booyaka/mcp-vet": 273,
+   "actions-attic": 83,
+   "agent-plugins-conformance-kit": 69,
+   "cargo-witness": 95,
+   "cse-bridge": 332,
+   "eslint10-matrix": 470,
+   "gemcatch": 611,
+   "grok-loop-kit": 343,
+   "grokscope": 301,
+   "mcp-app-debug": 345,
+   "npm-script-lens": 969,
+   "pal-schema-collect": 58,
+   "pmpt-eject": 49,
+   "pnpm11-ci-guard": 110,
+   "runner-drift": 371,
+   "studio-os": 534,
    "ts7-compat-guard": 120,
-   "wow-secret-lint": 396
+   "wow-secret-lint": 415
   },
   "packages": 18,
   "top": "npm-script-lens",
-  "top_n": 1206,
-  "weekly": 5708
+  "top_n": 969,
+  "weekly": 5548
  },
  "radar": {
-  "affected": 1762,
+  "affected": 1819,
   "buckets": [
    [
     "2027.1",
-    9
+    10
    ],
    [
     "2027.5",
@@ -55,7 +55,7 @@
    ],
    [
     "2027.6",
-    40
+    41
    ],
    [
     "2027.7",
@@ -63,7 +63,7 @@
    ],
    [
     "2027.8",
-    929
+    965
    ],
    [
     "2027.9",
@@ -71,29 +71,29 @@
    ],
    [
     "2027.10",
-    205
+    210
    ],
    [
     "2027.11",
-    240
+    243
    ],
    [
     "2027.12",
-    75
+    82
    ],
    [
     "2028.2",
-    90
+    94
    ]
   ],
-  "clean": 6516,
+  "clean": 6859,
   "core": "2027.1",
-  "findings": 4521,
-  "generated": "2026-12-29T03:56:28Z",
-  "next_count": 9,
+  "findings": 4643,
+  "generated": "2026-12-30T03:44:41Z",
+  "next_count": 10,
   "next_release": "2027.1",
   "rules": 630,
-  "scanned": 8281
+  "scanned": 8681
  },
  "upstream": {
   "merged": 2,
